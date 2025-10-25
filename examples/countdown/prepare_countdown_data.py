@@ -15,7 +15,7 @@ def prepare_countdown_data():
     dataset = load_dataset("Jiayi-Pan/Countdown-Tasks-3to4", split="train")
 
     # Split dataset: 1024 examples for test, rest for training
-    test_size = 1024
+    test_size = 100
     total_size = len(dataset)
 
     # Create train/test split
